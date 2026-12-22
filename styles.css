@@ -20,6 +20,8 @@
   --amber-100: #fef3c7;
   --amber-50: #fffbeb;
 
+  --green-700: #15803d;
+
   /* Neutrals */
   --ivory: #fbf9f4;
   --white: #ffffff;
@@ -137,6 +139,10 @@ textarea {
 
 .text-amber {
   color: var(--amber-600);
+}
+
+.text-green {
+  color: var(--green-700);
 }
 
 /* ==========================================================
